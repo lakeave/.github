@@ -16,12 +16,8 @@ Lake Ave Labs is an engineering consultancy based in Orlando, Florida. We work a
 - **Identity and security:** Okta, Microsoft Entra ID and Intune, designed around least privilege and Zero Trust.
 - **iOS development:** Native iPhone and iPad apps built with Swift and SwiftUI, from technical scoping through integrations, testing and App Store release.
 
-### About the company
-
-Lake Ave Labs LLC is a Florida limited liability company founded in 2024. Our approach is calm, precise engineering: understand the environment, explain the tradeoffs and make the next step clear.
-
-Founded by [Justin Harbour](https://justinharbour.com/), Founder & Managing Member. His personal GitHub account is [@justinharbour](https://github.com/justinharbour); this organization, [@lakeave](https://github.com/lakeave), is the company account.
+Founded by [Justin Harbour](https://justinharbour.com/), Founder & Managing Member. Visit his personal GitHub account at [@justinharbour](https://github.com/justinharbour)
 
 ### Get in touch
 
-[lakeavelabs.com](https://www.lakeavelabs.com/) · [hello@lakeavelabs.com](mailto:hello@lakeavelabs.com)
+[lakeavelabs.com](https://www.lakeavelabs.com/) · [hello@lakeavelabs.com](mailto:github@lakeavelabs.com)
